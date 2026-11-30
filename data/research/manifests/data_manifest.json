@@ -1,12 +1,12 @@
 {
   "artifacts": {
     "data/research/bitcoin_daily.csv": {
-      "bytes": 3722497,
+      "bytes": 3723204,
       "columns": 52,
-      "data_end": "2026-11-28",
+      "data_end": "2026-11-29",
       "data_start": "2010-01-01",
-      "rows": 6176,
-      "sha256": "43fb43eae15ba5128db1895e3d49e850a68baef7981c5d5459aa4d7d0ac9f4b6"
+      "rows": 6177,
+      "sha256": "f13f1311e709b32b6f79f93d60a529cdaa1ee04bf5a00009910e0118cfafc162"
     },
     "data/research/bitcoin_owner_estimates.csv": {
       "bytes": 794,
@@ -57,25 +57,25 @@
       "sha256": "0ff9b1943aaca3b8ca37043dba7c7ea81c7986c80f02a73429f314ce17e679b4"
     }
   },
-  "core_data_end": "2026-11-28",
-  "release_id": "2026-11-28-8cedeff283fd",
-  "retrieved_at_utc": "2026-11-29T18:37:40.455944+00:00",
+  "core_data_end": "2026-11-29",
+  "release_id": "2026-11-29-ce2bd8a89b9a",
+  "retrieved_at_utc": "2026-11-30T07:11:06.230673+00:00",
   "schema_version": 1,
   "sources": {
     "coinmetrics_efficiency": {
-      "carried_days": 28,
+      "carried_days": 29,
       "maximum_carry_days": 365,
       "observation_end": "2026-10-31"
     },
     "report_library": {
-      "generated_at": "2026-11-29T07:51:37+00:00",
-      "release_id": "2026-11-28",
+      "generated_at": "2026-11-30T00:26:55+00:00",
+      "release_id": "2026-11-29",
       "sha256": {
-        "annual_reference_data.csv": "76f06c82fe631916c8b4d91502ad3ddd43217b4598f7898296510ce97041d9ed",
+        "annual_reference_data.csv": "3012beaf81de9422448579e6e5699624f6ed35a2fe4938a7c8a8375d11355cba",
         "etf_daily.csv": "b04112ab8093c43384abc99b2e3a2940303c3e84551ce1494759a178c49253dc",
         "etf_quarterly.csv": "5d1452bb918fb588c841125cd5ee54505f80eb48b8a881085e92af68043b11c3",
         "etf_totals_daily.csv": "d9c0ba2afa82dc2b8e252e012c02f7f877a9f96cbfb511603fc7048213e0d60b",
-        "master_metrics_data.csv.gz": "4f8f9446d778cb4f66dc7b4a3241ba0b793671b1a79e01e513cfa2135b9a111d"
+        "master_metrics_data.csv.gz": "ca805916845ca43969148a0728d679d74b0b341eca617277670d098dcd237f74"
       },
       "status": "live",
       "url": "https://secretsatoshis.github.io/Bitcoin-Report-Library/csv"
