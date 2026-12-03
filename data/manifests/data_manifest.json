@@ -13,12 +13,12 @@
       "sha256": "7588ce1a10c65e45a533b62d3da4efe20760a47fec361646168473140c176ade"
     },
     "data/processed/bitcoin_daily.csv": {
-      "bytes": 111064,
+      "bytes": 111084,
       "columns": 2,
-      "data_end": "2026-12-01",
+      "data_end": "2026-12-02",
       "data_start": "2010-08-16",
-      "rows": 5952,
-      "sha256": "4ccff7e2345bc33dea7e89e7becc913374d16d5fc8cbdfcd70adc65bc541af4e"
+      "rows": 5953,
+      "sha256": "3efbb575a388d4c67a656fd54557254a4042437acf0c630954ae58a8f93c4369"
     },
     "data/processed/median_household_income_annual.csv": {
       "bytes": 579,
@@ -29,18 +29,18 @@
       "sha256": "a44f84a53f997e9bafb44a297b3b44aad9ab26349fc381e983f004da22403eeb"
     }
   },
-  "core_data_end": "2026-12-01",
-  "last_completed_utc_day": "2026-12-01",
-  "release_id": "2026-12-01-f60b617c0f06",
-  "retrieved_at_utc": "2026-12-02T12:58:32.650935+00:00",
+  "core_data_end": "2026-12-02",
+  "last_completed_utc_day": "2026-12-02",
+  "release_id": "2026-12-02-f68f7d404e79",
+  "retrieved_at_utc": "2026-12-03T07:11:17.873544+00:00",
   "schema_version": 1,
   "sources": {
     "report_library": {
-      "generated_at": "2026-12-02T12:27:13+00:00",
-      "release_id": "2026-12-01",
+      "generated_at": "2026-12-03T00:26:47+00:00",
+      "release_id": "2026-12-02",
       "sha256": {
-        "annual_reference_data.csv": "e872f7dc10d58862c47da3f336a325985f37e9b2ceba4f19a570af884481ad47",
-        "master_metrics_data.csv.gz": "6dd6ccf3f94025f98220e7b0cb00538b926340588f907872f4a982b74f5714fa"
+        "annual_reference_data.csv": "e168a27f97a686c32df45ad6de2d08c3637a01f0b593d956b96ada4cba71eee1",
+        "master_metrics_data.csv.gz": "4d0709d6e6f1d7fd276a9262e3a8f37c8c2201e8fb5cbb3ce307826729d3c39d"
       },
       "status": "live",
       "url": "https://secretsatoshis.github.io/Bitcoin-Report-Library/csv"
