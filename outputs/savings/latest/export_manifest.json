@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "run_id": "20261207T071125824537Z",
+  "run_id": "20261207T234311780808Z",
   "report_date": "2026-12-06",
   "snapshot_status": "interim",
   "provenance": {
@@ -8,7 +8,7 @@
     "source_data_end": "2026-12-06",
     "price_file": "data/processed/bitcoin_daily.csv",
     "price_sha256": "ac6377bbc2f0516a52a0fa75cb5d0cae63c8805352cda615fd2f1c2ceb768e3b",
-    "source_manifest_sha256": "cfba0544547ba91b6ffd6e8dc1f939d360aa8e95ae21175297a83ee5e0ce17c9",
+    "source_manifest_sha256": "0ef9f84d0cb58c0626af69ea75d712abdd0cbcfac967813ecc73f6861770e248",
     "engine_sha256": "943c3d1fa9d2375096d693b14af790bb79009a0c5425c7396abdde630c7cfb9e",
     "exporter_sha256": "3d28baf2986843211eba1aff27286f7c35db573867b70889c43d40a280e8346e"
   },
@@ -50,7 +50,7 @@
       "bytes": 1156
     },
     "savings_report.json": {
-      "sha256": "3d6532d73a7399cb4cfc68f3db8009493136420712eeb7d35725f6e80bd58fb3",
+      "sha256": "c23e8d481b2494633005621f3366bad9ddc2b61bd70a1b853310616c568dca11",
       "bytes": 12189
     },
     "ytd_summary.csv": {
