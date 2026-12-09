@@ -1,12 +1,12 @@
 {
   "artifacts": {
     "data/research/bitcoin_daily.csv": {
-      "bytes": 3728724,
+      "bytes": 3729403,
       "columns": 52,
-      "data_end": "2026-12-07",
+      "data_end": "2026-12-08",
       "data_start": "2010-01-01",
-      "rows": 6185,
-      "sha256": "5419c9b16cc699142d1806d38749df6ca029587eb8f019fbbdddf3607dbed33e"
+      "rows": 6186,
+      "sha256": "a683a807210f0760f839a6673e23332162c24eb458bb57dbc99bb2938bcbfbbd"
     },
     "data/research/bitcoin_owner_estimates.csv": {
       "bytes": 794,
@@ -15,26 +15,26 @@
       "sha256": "2c3a11d280be8c6b7d9acee13e405f3cd7430e68fd017aa17c8e65094a896ac1"
     },
     "data/research/etf_daily.csv": {
-      "bytes": 1352458,
+      "bytes": 1354225,
       "columns": 14,
-      "data_end": "2026-12-07",
+      "data_end": "2026-12-08",
       "data_start": "2024-01-11",
-      "rows": 8063,
-      "sha256": "e17c70ce7db4c2969986528e41873da0793870f0c548b1c503a38c14afdfa009"
+      "rows": 8075,
+      "sha256": "d4cf16c218303d119777522d83b83e970818b2cdfa9b14c807859fdd94c9049c"
     },
     "data/research/etf_quarterly.csv": {
-      "bytes": 26083,
+      "bytes": 26114,
       "columns": 15,
       "rows": 169,
-      "sha256": "0086a4be9a3b5483a13825ce8cc89fc8c6a4b3b84d3124b1c7c4912f83d01b09"
+      "sha256": "1c5e449e745af4033be65a79a899bdd1226cf2884f41598b8cec77ba385c9394"
     },
     "data/research/etf_totals_daily.csv": {
-      "bytes": 73615,
+      "bytes": 73716,
       "columns": 9,
-      "data_end": "2026-12-07",
+      "data_end": "2026-12-08",
       "data_start": "2024-01-11",
-      "rows": 730,
-      "sha256": "01c93731f31b3de35d5366a24430cba3a2581eb9b2ec34fa8b8bf6d872a79ee1"
+      "rows": 731,
+      "sha256": "c52d91541d57a74b9d9366ca49649583941f568fc56238a94fa6d2fb3e2b1e00"
     },
     "data/research/manifests/column_dictionary.csv": {
       "bytes": 3872,
@@ -57,25 +57,25 @@
       "sha256": "0ff9b1943aaca3b8ca37043dba7c7ea81c7986c80f02a73429f314ce17e679b4"
     }
   },
-  "core_data_end": "2026-12-07",
-  "release_id": "2026-12-07-7c53363a0f45",
-  "retrieved_at_utc": "2026-12-08T21:51:18.374753+00:00",
+  "core_data_end": "2026-12-08",
+  "release_id": "2026-12-08-f2710ba82c3c",
+  "retrieved_at_utc": "2026-12-09T07:11:12.987930+00:00",
   "schema_version": 1,
   "sources": {
     "coinmetrics_efficiency": {
-      "carried_days": 37,
+      "carried_days": 38,
       "maximum_carry_days": 365,
       "observation_end": "2026-10-31"
     },
     "report_library": {
-      "generated_at": "2026-12-08T11:09:53+00:00",
-      "release_id": "2026-12-07",
+      "generated_at": "2026-12-09T00:26:54+00:00",
+      "release_id": "2026-12-08",
       "sha256": {
-        "annual_reference_data.csv": "c2caa36b992187e9c2beb56051b2254c0d462800439abb5de320dca2dee62187",
-        "etf_daily.csv": "a559ccd09fadea2abb909fc6eba210b46053f593f9661cb325c1dc6705d6d9f8",
-        "etf_quarterly.csv": "392fddf05a4a7b3be2233a863cfac2ca11fbf4cbeb91138cb75d9625cbeb1263",
-        "etf_totals_daily.csv": "467c4e4654205b1f0511ceca9dd6d352c9accd7cb335dec5c8a44adc97ae78eb",
-        "master_metrics_data.csv.gz": "8e3c6e5e28eaf8e4b933e3cf0af324e193a4f1f8b7add84ff9fa64e407238695"
+        "annual_reference_data.csv": "b634a000611ff59cc6ed2c32411f90f7e97f5e46e9cd12744192147eaec129a3",
+        "etf_daily.csv": "bdffe1dbfedce6d895c4267d85e92bd9350e9ea88d62802ee8662196391dbe93",
+        "etf_quarterly.csv": "2fe3bacccfc36d0568112c9daa0dbe0ea4140ba719a12807d9122bc4a16b38e4",
+        "etf_totals_daily.csv": "05bfcb9d5220a96abf5f1911535d23e978c5a90ebfac8ab25d2a752d69e6252a",
+        "master_metrics_data.csv.gz": "f2aa498a6042493736f3fcc81f6a727e55db1e763932560f6fa21475173ae4cc"
       },
       "status": "live",
       "url": "https://secretsatoshis.github.io/Bitcoin-Report-Library/csv"
