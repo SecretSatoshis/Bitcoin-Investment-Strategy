@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "run_id": "20261212T030834407634Z",
-  "report_date": "2026-12-11",
+  "run_id": "20261213T015542438627Z",
+  "report_date": "2026-12-12",
   "snapshot_status": "interim",
   "provenance": {
-    "source_release_id": "2026-12-11-906a9f46427c",
-    "source_data_end": "2026-12-11",
+    "source_release_id": "2026-12-12-513f22220556",
+    "source_data_end": "2026-12-12",
     "price_file": "data/processed/bitcoin_daily.csv",
-    "price_sha256": "8e5af97480af835a1c99fd7524a1a6746777cf79b48f0547e77e57b32457358e",
-    "source_manifest_sha256": "2e216540aac0816f0212aab5832069a89e2979210e74223958d461fed12c4e2f",
+    "price_sha256": "19a3d501026c76706d773f1ceba23eab48b8ab5fd00ea74a44e3f59240d96444",
+    "source_manifest_sha256": "a05e119c52b38c4e3f034417fcea5af451f925fd1117dabc90cb3447da8aaca5",
     "engine_sha256": "943c3d1fa9d2375096d693b14af790bb79009a0c5425c7396abdde630c7cfb9e",
     "exporter_sha256": "3d28baf2986843211eba1aff27286f7c35db573867b70889c43d40a280e8346e"
   },
@@ -18,44 +18,44 @@
       "bytes": 2963
     },
     "cohort_comparison.png": {
-      "sha256": "9f7ec6b3de677dfbc7c7086c3d92632ea30c5a717cec08c90d31bec5cd7e317c",
-      "bytes": 279490
+      "sha256": "915e057366a6cde1a93da9b7cd2978332055558fcad5c230f1e98da58ed5d661",
+      "bytes": 281522
     },
     "cohort_comparison.svg": {
-      "sha256": "7204bd8aec9d07499be58af8703d8b21a7625d2613db053f07fa25b5d2f0f050",
+      "sha256": "a20bfc174fd9c0f856c3abf4b14697aec3bd02bae5ed34478195b38387ccc95b",
       "bytes": 139915
     },
     "cohort_paths.csv": {
-      "sha256": "c102cdbd8cd3b438a2de65b917a5fd576dd62a3ed5d7ca9128cf21ec3ed9bc45",
-      "bytes": 1085263
+      "sha256": "e99b033daacf939e86f8c6eb9e931fc4c813f3d0b87f5b757deebd86c4e86c17",
+      "bytes": 1086171
     },
     "cohort_summary.csv": {
-      "sha256": "8a59f33e90a5a6b98c7d7f9b39e7acbfaf25bcf614db58d6dee64dda97d1a337",
-      "bytes": 1996
+      "sha256": "d845c42012879f6231703370ee8b973c8deaa12ef87900028514bdce4debc5a1",
+      "bytes": 2006
     },
     "contribution_schedule.csv": {
       "sha256": "38396dddd8b413935dcd0c877f38b2b9232b49bac8cb4c59ce2b8fdeacbb2134",
       "bytes": 17277
     },
     "current_year_savings.png": {
-      "sha256": "50e1c36b5d28e51227d4d28d5bb26870be41375405dae097d3e2a3872801b58e",
-      "bytes": 213172
+      "sha256": "30c797953dfc5df601d029bd052542c10184c5c51cdae94ae824c3f9670132c7",
+      "bytes": 215167
     },
     "current_year_savings.svg": {
-      "sha256": "5261555ee57bd238d5a53e8d68da2672cf40937e0d4848d50ff26ed4208afe4a",
-      "bytes": 107117
+      "sha256": "134e92e93491201dfc8cd3e9aa46cc05dd2514c65b3f9d86c40bd2cbdc52454f",
+      "bytes": 108123
     },
     "plan_definition.json": {
-      "sha256": "9f1ee5c0e133e6e4bb3284b39ed0111e08a06c198b3f593dfc4c08cc9ee908a1",
+      "sha256": "4360f894e00395f48aa1d7bd80ffa03ed021e1b2b633d2840ee1fe6bdd16f06b",
       "bytes": 1156
     },
     "savings_report.json": {
-      "sha256": "1b34ec59efe73d861c2371d5b555f84b6b9eee767cbf87b24a6c29ed0672f64f",
-      "bytes": 12192
+      "sha256": "01237724dc77581837242b307b775636706aab6c243aced55677d43aa5d4fb9d",
+      "bytes": 12194
     },
     "ytd_summary.csv": {
-      "sha256": "e0c4b8c344ae0672682c7e2d7a0dfa1fb17a625d223d0212e5b942a73aebcc77",
-      "bytes": 1822
+      "sha256": "8a02689f55f9f82a50dd61fbb2712bc8bb9bf84d07f1074097ab50bcef6406ee",
+      "bytes": 1821
     }
   }
 }
