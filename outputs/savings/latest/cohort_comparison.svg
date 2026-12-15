@@ -1740,36 +1740,22 @@ z
     </g>
    </g>
    <g id="text_6">
-    <!-- Interim  ·  13 Dec 2026 -->
+    <!-- Interim  ·  14 Dec 2026 -->
     <g style="fill: #9090a8" transform="translate(962.16 172.728) scale(0.1 -0.1)">
      <defs>
-      <path id="JetBrainsMono-Regular-21b" d="M 1850 -64 
-Q 1427 -64 1110 105 
-Q 794 275 621 576 
-Q 448 877 448 1280 
-L 1024 1280 
-Q 1024 890 1245 669 
-Q 1466 448 1856 448 
-Q 2253 448 2470 678 
-Q 2688 909 2688 1280 
-L 2688 1613 
-Q 2688 2010 2470 2227 
-Q 2253 2445 1856 2445 
-L 1376 2445 
-L 1376 3021 
-L 2534 4147 
-L 640 4147 
-L 640 4672 
-L 3117 4672 
-L 3117 4096 
-L 1869 2886 
-L 1869 2957 
-Q 2509 2957 2886 2592 
-Q 3264 2227 3264 1613 
-L 3264 1280 
-Q 3264 877 3088 576 
-Q 2912 275 2592 105 
-Q 2272 -64 1850 -64 
+      <path id="JetBrainsMono-Regular-21c" d="M 2624 0 
+L 2624 1024 
+L 512 1024 
+L 512 1926 
+L 2362 4672 
+L 2989 4672 
+L 1088 1805 
+L 1088 1549 
+L 2624 1549 
+L 2624 2688 
+L 3200 2688 
+L 3200 0 
+L 2624 0 
 z
 " transform="scale(0.015625)"/>
       <path id="JetBrainsMono-Regular-21a" d="M 589 0 
@@ -1840,7 +1826,7 @@ z
      <use xlink:href="#JetBrainsMono-Regular-2a8" transform="translate(600 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-2a8" transform="translate(660 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(720 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(780 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(780 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-2a8" transform="translate(840 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21" transform="translate(900 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-d8" transform="translate(960 0)"/>
@@ -2269,6 +2255,35 @@ Q 2106 1082 2221 950
 Q 2336 819 2560 819 
 z
 " transform="scale(0.015625)"/>
+      <path id="JetBrainsMono-Regular-21b" d="M 1869 -64 
+Q 1421 -64 1091 102 
+Q 762 269 579 573 
+Q 397 877 397 1280 
+L 1146 1280 
+Q 1146 947 1338 761 
+Q 1530 576 1875 576 
+Q 2227 576 2416 768 
+Q 2605 960 2605 1280 
+L 2605 1638 
+Q 2605 1971 2413 2156 
+Q 2221 2342 1875 2342 
+L 1363 2342 
+L 1363 3027 
+L 2426 4026 
+L 602 4026 
+L 602 4672 
+L 3181 4672 
+L 3181 3987 
+L 1882 2778 
+L 1882 2989 
+Q 2560 2989 2953 2624 
+Q 3347 2259 3347 1638 
+L 3347 1280 
+Q 3347 877 3168 573 
+Q 2989 269 2653 102 
+Q 2317 -64 1869 -64 
+z
+" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#JetBrainsMono-Regular-3c3"/>
      <use xlink:href="#JetBrainsMono-Regular-2a8" transform="translate(60 0)"/>
@@ -2441,71 +2456,74 @@ z
     </g>
    </g>
    <g id="text_21">
-    <!-- $6,690 -->
+    <!-- $6,389 -->
     <g style="fill: #e4e4ef" transform="translate(421.6896 295.92) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
     </g>
    </g>
    <g id="text_22">
-    <!-- $10,147 -->
+    <!-- $10,148 -->
     <g style="fill: #e4e4ef" transform="translate(529.8048 295.92) scale(0.12 -0.12)">
-     <defs>
-      <path id="JetBrainsMono-Regular-21c" d="M 2624 0 
-L 2624 1024 
-L 512 1024 
-L 512 1926 
-L 2362 4672 
-L 2989 4672 
-L 1088 1805 
-L 1088 1549 
-L 2624 1549 
-L 2624 2688 
-L 3200 2688 
-L 3200 0 
-L 2624 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="JetBrainsMono-Regular-21f" d="M 1184 0 
-L 2854 4147 
-L 1088 4147 
-L 1088 3456 
-L 512 3456 
-L 512 4672 
-L 3424 4672 
-L 3424 4109 
-L 1805 0 
-L 1184 0 
-z
-" transform="scale(0.015625)"/>
-     </defs>
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_23">
-    <!-- $16,836 -->
+    <!-- $16,536 -->
     <g style="fill: #f7931a" transform="translate(660.8448 295.92) scale(0.12 -0.12)">
+     <defs>
+      <path id="JetBrainsMono-Regular-21d" d="M 1907 -64 
+Q 1286 -64 899 253 
+Q 512 570 474 1107 
+L 1216 1107 
+Q 1242 864 1421 726 
+Q 1600 589 1914 589 
+Q 2266 589 2445 774 
+Q 2624 960 2624 1293 
+L 2624 1747 
+Q 2624 2086 2445 2268 
+Q 2266 2451 1920 2451 
+Q 1702 2451 1542 2355 
+Q 1382 2259 1306 2099 
+L 576 2099 
+L 608 4672 
+L 3200 4672 
+L 3200 4000 
+L 1318 4000 
+L 1299 2592 
+L 1485 2592 
+L 1299 2426 
+Q 1299 2726 1532 2899 
+Q 1766 3072 2163 3072 
+Q 2733 3072 3049 2723 
+Q 3366 2374 3366 1747 
+L 3366 1293 
+Q 3366 666 2982 301 
+Q 2598 -64 1907 -64 
+z
+" transform="scale(0.015625)"/>
+     </defs>
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(300 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_24">
-    <!-- −$3,164 -->
+    <!-- −$3,464 -->
     <g style="fill: #e4e4ef" transform="translate(781.4016 295.92) scale(0.12 -0.12)">
      <defs>
       <path id="JetBrainsMono-Regular-2c4" d="M 896 1856 
@@ -2520,13 +2538,13 @@ z
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(300 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_25">
-    <!-- $20,293 -->
+    <!-- $20,295 -->
     <g style="fill: #e4e4ef" transform="translate(907.2 295.92) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(60 0)"/>
@@ -2534,41 +2552,23 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_26">
-    <!-- −$3,457 -->
+    <!-- −$3,759 -->
     <g style="fill: #e4e4ef" transform="translate(1038.24 295.92) scale(0.12 -0.12)">
      <defs>
-      <path id="JetBrainsMono-Regular-21d" d="M 1907 -64 
-Q 1338 -64 973 230 
-Q 608 525 544 1024 
-L 1120 1024 
-Q 1152 749 1357 598 
-Q 1562 448 1914 448 
-Q 2317 448 2518 665 
-Q 2720 883 2720 1280 
-L 2720 1734 
-Q 2720 2131 2518 2348 
-Q 2317 2566 1920 2566 
-Q 1670 2566 1484 2435 
-Q 1299 2304 1216 2086 
-L 640 2086 
-L 672 4672 
-L 3130 4672 
-L 3130 4147 
-L 1229 4147 
-L 1210 2592 
-L 1389 2592 
-L 1210 2426 
-Q 1210 2726 1450 2899 
-Q 1690 3072 2093 3072 
-Q 2662 3078 2979 2723 
-Q 3296 2368 3296 1734 
-L 3296 1280 
-Q 3296 659 2931 297 
-Q 2566 -64 1907 -64 
+      <path id="JetBrainsMono-Regular-21f" d="M 1184 0 
+L 2854 4147 
+L 1088 4147 
+L 1088 3456 
+L 512 3456 
+L 512 4672 
+L 3424 4672 
+L 3424 4109 
+L 1805 0 
+L 1184 0 
 z
 " transform="scale(0.015625)"/>
      </defs>
@@ -2576,9 +2576,9 @@ z
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_27">
@@ -2616,19 +2616,19 @@ z
     </g>
    </g>
    <g id="text_30">
-    <!-- $11,483 -->
+    <!-- $10,967 -->
     <g style="fill: #e4e4ef" transform="translate(414.4896 334.8) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_31">
-    <!-- $20,598 -->
+    <!-- $20,599 -->
     <g style="fill: #e4e4ef" transform="translate(529.8048 334.8) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(60 0)"/>
@@ -2636,35 +2636,35 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(360 0)"/>
-    </g>
-   </g>
-   <g id="text_32">
-    <!-- $32,081 -->
-    <g style="fill: #f7931a" transform="translate(660.8448 334.8) scale(0.12 -0.12)">
-     <use xlink:href="#JetBrainsMono-Regular-2af"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(360 0)"/>
-    </g>
-   </g>
-   <g id="text_33">
-    <!-- −$7,919 -->
-    <g style="fill: #e4e4ef" transform="translate(781.4016 334.8) scale(0.12 -0.12)">
-     <use xlink:href="#JetBrainsMono-Regular-2c4"/>
-     <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(300 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
     </g>
    </g>
+   <g id="text_32">
+    <!-- $31,566 -->
+    <g style="fill: #f7931a" transform="translate(660.8448 334.8) scale(0.12 -0.12)">
+     <use xlink:href="#JetBrainsMono-Regular-2af"/>
+     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(360 0)"/>
+    </g>
+   </g>
+   <g id="text_33">
+    <!-- −$8,434 -->
+    <g style="fill: #e4e4ef" transform="translate(781.4016 334.8) scale(0.12 -0.12)">
+     <use xlink:href="#JetBrainsMono-Regular-2c4"/>
+     <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
+    </g>
+   </g>
    <g id="text_34">
-    <!-- $41,195 -->
+    <!-- $41,198 -->
     <g style="fill: #e4e4ef" transform="translate(907.2 334.8) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(60 0)"/>
@@ -2672,19 +2672,19 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_35">
-    <!-- −$9,114 -->
+    <!-- −$9,632 -->
     <g style="fill: #e4e4ef" transform="translate(1038.24 334.8) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2c4"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_36">
@@ -2722,19 +2722,19 @@ z
     </g>
    </g>
    <g id="text_39">
-    <!-- $19,379 -->
+    <!-- $18,508 -->
     <g style="fill: #e4e4ef" transform="translate(414.4896 373.68) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_40">
-    <!-- $31,362 -->
+    <!-- $31,364 -->
     <g style="fill: #e4e4ef" transform="translate(529.8048 373.68) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(60 0)"/>
@@ -2742,35 +2742,36 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_41">
-    <!-- $50,741 -->
+    <!-- $49,872 -->
     <g style="fill: #f7931a" transform="translate(660.8448 373.68) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
-     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_42">
-    <!-- −$9,259 -->
-    <g style="fill: #e4e4ef" transform="translate(781.4016 373.68) scale(0.12 -0.12)">
+    <!-- −$10,128 -->
+    <g style="fill: #e4e4ef" transform="translate(774.2016 373.68) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2c4"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(420 0)"/>
     </g>
    </g>
    <g id="text_43">
-    <!-- $62,724 -->
+    <!-- $62,729 -->
     <g style="fill: #e4e4ef" transform="translate(907.2 373.68) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(60 0)"/>
@@ -2778,20 +2779,20 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_44">
-    <!-- −$11,983 -->
+    <!-- −$12,856 -->
     <g style="fill: #e4e4ef" transform="translate(1031.04 373.68) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2c4"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(360 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(420 0)"/>
     </g>
    </g>
    <g id="text_45">
@@ -2829,19 +2830,19 @@ z
     </g>
    </g>
    <g id="text_48">
-    <!-- $37,244 -->
+    <!-- $35,569 -->
     <g style="fill: #e4e4ef" transform="translate(414.4896 412.56) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_49">
-    <!-- $42,450 -->
+    <!-- $42,453 -->
     <g style="fill: #e4e4ef" transform="translate(529.8048 412.56) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(60 0)"/>
@@ -2849,53 +2850,55 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(360 0)"/>
-    </g>
-   </g>
-   <g id="text_50">
-    <!-- $79,693 -->
-    <g style="fill: #f7931a" transform="translate(660.8448 412.56) scale(0.12 -0.12)">
-     <use xlink:href="#JetBrainsMono-Regular-2af"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(360 0)"/>
     </g>
    </g>
+   <g id="text_50">
+    <!-- $78,022 -->
+    <g style="fill: #f7931a" transform="translate(660.8448 412.56) scale(0.12 -0.12)">
+     <use xlink:href="#JetBrainsMono-Regular-2af"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(60 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(360 0)"/>
+    </g>
+   </g>
    <g id="text_51">
-    <!-- −$307 -->
-    <g style="fill: #e4e4ef" transform="translate(795.8016 412.56) scale(0.12 -0.12)">
+    <!-- −$1,978 -->
+    <g style="fill: #e4e4ef" transform="translate(781.4016 412.56) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2c4"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_52">
-    <!-- $84,899 -->
+    <!-- $84,906 -->
     <g style="fill: #e4e4ef" transform="translate(907.2 412.56) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_53">
-    <!-- −$5,206 -->
+    <!-- −$6,884 -->
     <g style="fill: #e4e4ef" transform="translate(1038.24 412.56) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2c4"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_54">
@@ -2934,19 +2937,19 @@ z
     </g>
    </g>
    <g id="text_57">
-    <!-- $55,370 -->
+    <!-- $52,881 -->
     <g style="fill: #e4e4ef" transform="translate(414.4896 451.44) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21b" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_58">
-    <!-- $53,870 -->
+    <!-- $53,874 -->
     <g style="fill: #e4e4ef" transform="translate(529.8048 451.44) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(60 0)"/>
@@ -2954,24 +2957,24 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_59">
-    <!-- $109,240 -->
+    <!-- $106,755 -->
     <g style="fill: #f7931a" transform="translate(653.6448 451.44) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(60 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(180 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(420 0)"/>
     </g>
    </g>
    <g id="text_60">
-    <!-- +$9,240 -->
+    <!-- +$6,755 -->
     <g style="fill: #e4e4ef" transform="translate(781.4016 451.44) scale(0.12 -0.12)">
      <defs>
       <path id="JetBrainsMono-Regular-2c3" d="M 1638 608 
@@ -2992,15 +2995,15 @@ z
      </defs>
      <use xlink:href="#JetBrainsMono-Regular-2c3"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21e" transform="translate(120 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21a" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(240 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(300 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(360 0)"/>
     </g>
    </g>
    <g id="text_61">
-    <!-- $107,740 -->
+    <!-- $107,748 -->
     <g style="fill: #e4e4ef" transform="translate(900 451.44) scale(0.12 -0.12)">
      <use xlink:href="#JetBrainsMono-Regular-2af"/>
      <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(60 0)"/>
@@ -3009,19 +3012,17 @@ z
      <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(240 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21f" transform="translate(300 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(360 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(420 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-220" transform="translate(420 0)"/>
     </g>
    </g>
    <g id="text_62">
-    <!-- +$1,501 -->
-    <g style="fill: #e4e4ef" transform="translate(1038.24 451.44) scale(0.12 -0.12)">
-     <use xlink:href="#JetBrainsMono-Regular-2c3"/>
+    <!-- −$994 -->
+    <g style="fill: #e4e4ef" transform="translate(1052.64 451.44) scale(0.12 -0.12)">
+     <use xlink:href="#JetBrainsMono-Regular-2c4"/>
      <use xlink:href="#JetBrainsMono-Regular-2af" transform="translate(60 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(120 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-23c" transform="translate(180 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-21d" transform="translate(240 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-218" transform="translate(300 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-219" transform="translate(360 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(120 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-221" transform="translate(180 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-21c" transform="translate(240 0)"/>
     </g>
    </g>
    <g id="text_63">
