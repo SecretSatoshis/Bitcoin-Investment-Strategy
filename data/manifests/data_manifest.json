@@ -32,15 +32,15 @@
   "core_data_end": "2026-12-15",
   "last_completed_utc_day": "2026-12-15",
   "release_id": "2026-12-15-8117c1a19915",
-  "retrieved_at_utc": "2026-12-16T04:42:04.360627+00:00",
+  "retrieved_at_utc": "2026-12-16T19:50:54.067046+00:00",
   "schema_version": 1,
   "sources": {
     "report_library": {
-      "generated_at": "2026-12-16T00:27:22+00:00",
+      "generated_at": "2026-12-16T11:53:13+00:00",
       "release_id": "2026-12-15",
       "sha256": {
         "annual_reference_data.csv": "8180b7c6cb3bb007f729a76288d3b26c4365330c672204b25ddc8045b93e7527",
-        "master_metrics_data.csv.gz": "45a671267763de19dbd1be1ebfd41485ee25f184462cb5ad4a80b448c847e565"
+        "master_metrics_data.csv.gz": "dd205ccf86cae9619453a77964a336007e48309b46a384daa2c21e0ceecc7bd4"
       },
       "status": "live",
       "url": "https://secretsatoshis.github.io/Bitcoin-Report-Library/csv"
