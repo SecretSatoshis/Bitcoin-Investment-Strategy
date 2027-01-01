@@ -42,7 +42,7 @@
     "source_data_end": "2026-12-31",
     "price_file": "data/processed/bitcoin_daily.csv",
     "price_sha256": "9235b9dceed7d16886781860fb6b47205615ddc44de40bb12315cfa0620381fd",
-    "source_manifest_sha256": "1fa2a107f7f94080bf373ce9ee2a0a21e1eb3482b83a6fb60e4322006eb07696",
+    "source_manifest_sha256": "4b0847c632523c610d5bb9e6b3db43d3c9954edf87f3a6b9e3a020717b1a8b61",
     "engine_sha256": "943c3d1fa9d2375096d693b14af790bb79009a0c5425c7396abdde630c7cfb9e",
     "exporter_sha256": "3d28baf2986843211eba1aff27286f7c35db573867b70889c43d40a280e8346e"
   },
